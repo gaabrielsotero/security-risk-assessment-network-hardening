@@ -4,13 +4,13 @@
 
 This repository contains a short, structured security risk assessment for a social media platform that experienced a data breach due to weak network and access controls. The focus is on applying network hardening measures in a way that reflects how GRC and IT risk teams document and treat security issues.  
 
-The scenario is based on a lab from the Google Cybersecurity Certificate, but the analysis is written in a professional, reusable format for real‑world environments. [web:16][web:14]  
+The scenario is based on a lab from the Google Cybersecurity Certificate, but the analysis is written in a professional, reusable format for real‑world environments. 
 
 ---
 
 ## 2. Scenario
 
-A social media company stores customers’ personal information (names, addresses, and other identifiers). The organization recently suffered a data breach that exposed this information. A simple post‑incident review identified four key vulnerabilities: [web:16]  
+A social media company stores customers’ personal information (names, addresses, and other identifiers). The organization recently suffered a data breach that exposed this information. A simple post‑incident review identified four key vulnerabilities: 
 
 1. Employees share passwords.  
 2. The database administrator password is still set to the default value.  
@@ -66,7 +66,7 @@ To keep the response focused and realistic, three complementary hardening contro
    - Enable MFA for administrative accounts and accounts with access to sensitive data.  
    - Require at least two independent factors (e.g., password plus authenticator app or hardware token).  
 
-These measures are consistent with the network hardening topics covered in the Google Cybersecurity program, such as port filtering, access control, and strong authentication. [web:16][web:14]  
+These measures are consistent with the network hardening topics covered in the Google Cybersecurity program, such as port filtering, access control, and strong authentication. 
 
 ---
 
@@ -121,7 +121,7 @@ The impact of a potential incident remains high due to the sensitivity of the cu
 
 ## 8. Relation to the Google Cybersecurity Certificate
 
-This project takes a course activity on network hardening and turns it into a structured security risk assessment that can fit into a real GRC / IT risk workflow. [web:16][web:14]  
+This project takes a course activity on network hardening and turns it into a structured security risk assessment that can fit into a real GRC / IT risk workflow. 
 
 It demonstrates:  
 
